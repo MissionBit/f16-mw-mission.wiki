@@ -1,0 +1,104 @@
+> Overall, the first day went pretty well. The students got set up with
+> Chrome and Brackets, and got to play around with the Chrome developer tools.
+> Didn't get to the Github setup or the roll call demonstration, so we'll
+> save that for next class.
+
+> A bunch of students had trouble getting their sites up. Some were rejected because
+> they did not verify their email, but others didn't have anything out of place
+> yet they still weren't able to get their sites up.
+
+Account
+=======
+
+> No problems here, everyone was able to do this.
+
+Browser
+=======
+
+> Automatically installed? by ops, so not necessary
+
+Text Editor
+===========
+
+> Could we also automate this?
+> Nvermind, installing this teaches kids how to reproduce their environment
+
+"Remixing" Websites
+===================
+
+> A couple kids figured out how to change images and css through the inspector as well.
+
+GitHub
+======
+
+GitHub is a free service we'll be using to keep our code safe and help us
+collaborate. GitHub is like a backup service for your code, and if you
+make sure to push your code there every class you won't lose it, even
+if you aren't using the same laptop every class, or you accidentally
+delete a file or make a mistake after you've pushed it. When working
+in groups it also makes it much easier for multiple people to
+collaborate on the same project.
+
+Go to [https://github.com/](https://github.com/) and sign up for an account. You should also download
+the GitHub application from [http://mac.github.com/](http://mac.github.com/) and set it up with
+your account.
+
+GitHub won't spam you, but the email address you choose will be associated
+with your account and by default it may be published along with your code.
+If you don't want that, go to the Emails section under Account Settings.
+After you verify your email address there will be an option to
+"Keep my email address private".
+
+> Students still forgot to verify their emails, but overall this went pretty smoothly.
+
+Roll Call
+=========
+* Get a sheet of paper and a sharpie or pen
+* Write your name on the sheet of paper!
+* Use Photo Booth on your laptop to take a picture of yourself with your name
+* Drag and drop your photo into a new comment on the Roll Call issue on Github.
+
+> Unfortunately we didn't get to this, so we'll have to do it next Monday.
+
+Making a Repository
+===================
+
+Open the GitHub app and sign in. Click the `+` at the top and name your new repository `YOURNAME.github.io`. For example, if your GitHub username is
+`pokemon-fan` then the name should be `pokemon-fan.github.io`.
+
+Now open Brackets and press `Opt-Cmd-O` (File -> Open Folder).
+Navigate to your home directory by pressing `Shift-Cmd-H`
+(or use the pulldown). Choose your repository and then click Open (or
+press return).
+
+Press `Cmd-N` (File -> New) to create a new file. Type anything you
+want, such as "Hello World", into the window and then press
+`Cmd-S` (File -> Save). Choose the name `index.html` and click Save.
+
+Switch back to GitHub with `Cmd-Tab`. You should see the changes you
+made. Click on the `+` with arrows icon so that the button says
+"Commit and Sync". Type in a quick note about what you did in Summary
+and then click "Commit and Sync".
+
+After about 10 minutes, you'll have your own website at
+http://YOURNAME.github.io/ - we'll be using this repository throughout
+the semester so you can easily show off your projects.
+
+> Most students had questions about this and I suspect it is because they would
+> rather someone told them what to do than read the instructions and potentially
+> get lost. We'll have to figure out how to combat that and make them more confident.
+
+Above and Beyond
+================
+
+Brackets supports a live preview mode! Go to File -> Live Preview and you can see changes to your website as you type them.
+
+You can get started on Mozilla's HTML intro or Codecademy's web track and start picking
+up HTML tags to use on your website!
+
+* [Mozilla HTML intro](http://bit.ly/mdn-html-intro)
+* [Codecademy Web Track](http://www.codecademy.com/tracks/web)
+
+> Some students got to this and are clearly going to be ahead in the class.
+> We'll also have to include some material for them to stay engaged as well.
+> Potentially fast track them and allow them to work on their own project in a group
