@@ -13,6 +13,7 @@ out how to make just about anything you want. Even if you don't decide to study 
 ###How we're going to do it
 Week 1:
 * [[Setup]]
+Week 2:
 * [[HTML]]
 
 ###References
