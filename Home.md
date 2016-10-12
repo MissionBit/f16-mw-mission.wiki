@@ -16,6 +16,8 @@ Week 1:
 
 Week 2:
 * [[HTML]]
+
+Week 3:
 * [[CSS]]
 
 ###References
