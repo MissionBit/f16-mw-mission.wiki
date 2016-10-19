@@ -221,25 +221,27 @@ add additional move types!
             }
 
             // this checks the moves and determines the winner.
+            // FIXME: use `return` to send back the winner for each possible pairing
+            // of moves.
             function checkMoves(your_move, their_move) {
                 if (your_move === "rock" && their_move === "rock") {
                     return "tie";
                 } else if (your_move === "rock" && their_move === "paper") {
-                    return "them";
+                    // FIXME: fill me in
                 } else if (your_move === "rock" && their_move === "scissors") {
-                    return "you";
+                    // FIXME: fill me in
                 } else if (your_move === "paper" && their_move === "rock") {
-                    return "you";
+                    // FIXME: fill me in
                 } else if (your_move === "paper" && their_move === "paper") {
-                    return "tie";
+                    // FIXME: fill me in
                 } else if (your_move === "paper" && their_move === "scissors") {
-                    return "them";
+                    // FIXME: fill me in
                 } else if (your_move === "scissors" && their_move === "rock") {
-                    return "them";
+                    // FIXME: fill me in
                 } else if (your_move === "scissors" && their_move === "paper") {
-                    return "you";
+                    // FIXME: fill me in
                 } else if (your_move === "scissors" && their_move === "scissors") {
-                    return "tie";
+                    // FIXME: fill me in
                 }
             }
 
