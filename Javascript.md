@@ -4,8 +4,7 @@ examples of these before, like recipes for baking a pie, or using FOIL to expand
 polynomials. Anything that can be described as a set of concrete steps is an
 algorithm.
 
-Any app or program or game you have seen has many algorithms behind it which
-define the behavior of how they work. In order to write code to make them work,
+Any app or program or game you have seen has many algorithms behind it which define the behavior of how they work. In order to write code to make them work,
 we first need to outline them in English and "translate" into something a
 computer can understand.
 
@@ -266,3 +265,7 @@ add additional move types!
     </body>
 </html>
 ```
+
+# Resources
+* https://www.codecademy.com/courses/getting-started-v2
+* https://www.khanacademy.org/computing/computer-programming/programming/drawing-basics/
