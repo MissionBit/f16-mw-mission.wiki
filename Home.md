@@ -29,6 +29,9 @@ Week 5:
 Week 6:
 * [[Javascript]]
 
+Week 7:
+* [[Phaser]]
+
 ###References
 * [HTML Cheatsheet](https://mozteach.makes.org/thimble/html-cheatsheet)
 * [CSS Cheatsheet](https://mozteach.makes.org/thimble/css-cheatsheet)
