@@ -32,6 +32,9 @@ Week 6:
 Week 7:
 * [[Phaser]]
 
+Week 8:
+* http://phaser.io/tutorials/making-your-first-phaser-game
+
 ###References
 * [HTML Cheatsheet](https://mozteach.makes.org/thimble/html-cheatsheet)
 * [CSS Cheatsheet](https://mozteach.makes.org/thimble/css-cheatsheet)
